@@ -14,11 +14,13 @@ F = 0.07*9.81 = 0.687 N
 Force (total) = 0.687 * 40 = 27.48 N
 
 Lead Screw parameters
+
 Lead of Screw, L = 8mm = 0.008m
+
 Efficiency of lead screw, n= 0.35
 
 Torque required
-T = (27.48 * 0.008)/ (2*3.14*0.35)
+T = (27.48 * 0.008)/ (2 * 3.14 * 0.35)
 T = 0.196 Nm
 T = 2 kg.cm
 
