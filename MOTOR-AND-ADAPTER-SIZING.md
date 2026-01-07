@@ -8,7 +8,9 @@ Mass of the load = 15-20g
 Total mass(m) = 55 + 15 = 70g = 0.07kg
 
 Force required to lift the load
+
 F = m*g
+
 F = 0.07*9.81 = 0.687 N
 
 Force (total) = 0.687 * 40 = 27.48 N
